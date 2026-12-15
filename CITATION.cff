@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "mars-dtn-secure-routing"
+type: software
+authors:
+  - family-names: Garamollayev
+    given-names: Murad
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Autonomous Delay-Tolerant Networking Architecture for Surface-to-Orbit Communication in Future Mars Missions"
+  authors:
+    - family-names: Garamollayev
+      given-names: Murad
+    - family-names: Ibrahimova
+      given-names: Arzu
+    - family-names: Dadashzade
+      given-names: Hesen
+  collection-title: "77th International Astronautical Congress (IAC 2026)"
+  conference:
+    name: "77th International Astronautical Congress"
+    city: Antalya
+    country: TR
+  year: 2026
+  notes: "IAC-26,B2,5,6,x108085"
